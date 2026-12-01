@@ -4,7 +4,7 @@
      diferente da prévia CMA (escura, laranja zarcão, Barlow Condensed).
      Referência de sistema: awesome-design-md "ibm" (grade rígida, tipografia funcional), trocado pra cores do logo da Metal Art.
      Fontes: Archivo (largura variável, expandida nos títulos) + Public Sans.
-     As molduras com X são onde entram as fotos reais do Instagram da empresa. -->
+     Fotos: Instagram @serralheriametalart. -->
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
@@ -83,6 +83,12 @@ p{margin:0;text-wrap:pretty}
 .ph figcaption{position:relative;background:var(--sheet);border:1px solid var(--line);padding:.45rem .8rem;text-align:center;font-size:.85rem;line-height:1.35;color:var(--ink-2);max-width:80%}
 .ph figcaption b{display:block;color:var(--ink);font-family:var(--display);font-stretch:110%;font-size:.98rem}
 figure{margin:0}
+
+.ph.has-img{background:var(--ink)}
+.ph.has-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.ph.has-img:hover img{transform:scale(1.03)}
+.ph.has-img::before,.ph.has-img::after{z-index:1}
+@media (prefers-reduced-motion:reduce){.ph.has-img:hover img{transform:none}}
 
 /* hero */
 .hero{background:var(--sheet);border-bottom:1px solid var(--line)}
@@ -165,7 +171,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-<div class="note" role="note"><div class="wrap"><span><b>Prévia do site.</b> As molduras com X são onde entram as fotos reais dos trabalhos de vocês.</span></div></div>
+<div class="note" role="note"><div class="wrap"><span><b>Prévia do site</b> feita por Luís Antônio, com fotos do Instagram da Metal Art.</span></div></div>
 
 <header class="top">
   <div class="wrap">
@@ -200,7 +206,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
         <a class="btn btn-line" href="#trabalhos">Ver trabalhos</a>
       </div>
     </div>
-    <figure class="ph" data-enter="2"><figcaption><b>Foto principal</b>portão pivotante pronto, instalado</figcaption></figure>
+    <figure class="ph has-img" data-enter="2"><img src="/metalart/img/estrutura-platibanda.jpg" alt="Estrutura metálica com platibanda montada pela Metal Art" fetchpriority="high" decoding="async" style="object-position:center 35%"></figure>
   </div>
 </section>
 
@@ -225,16 +231,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
 <section class="sec" id="trabalhos" aria-labelledby="trabalhos-h" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="trabalhos-h">Trabalhos entregues</h2>
-      <p>Uma amostra do que já saiu da oficina pra casas, comércios e indústrias de Bauru.</p>
+      <h2 id="trabalhos-h">Direto da oficina</h2>
+      <p>Escadas, portões, grades e brises fabricados pela Metal Art, do jeito que saem da solda.</p>
     </div>
     <div class="works">
-      <figure class="ph w1"><figcaption><b>Estrutura metálica</b>cobertura com platibanda</figcaption></figure>
-      <figure class="ph w2"><figcaption><b>Portão deslizante</b>residencial</figcaption></figure>
-      <figure class="ph w3"><figcaption><b>Pergolado metálico</b>área externa</figcaption></figure>
-      <figure class="ph w4"><figcaption><b>Escada caracol</b>chapa antiderrapante</figcaption></figure>
-      <figure class="ph w5"><figcaption><b>Grade de proteção</b>pintura eletrostática</figcaption></figure>
-      <figure class="ph w6"><figcaption><b>Brise metálico</b>fachada</figcaption></figure>
+      <figure class="ph has-img w1"><img src="/metalart/img/escada-caracol.jpg" alt="Escada caracol com degraus de chapa antiderrapante, na oficina" loading="lazy" decoding="async" style="object-position:center 55%"></figure>
+      <figure class="ph has-img w2"><img src="/metalart/img/destaque.jpg" alt="Portão com lanças sendo fabricado na oficina da Metal Art" loading="lazy" decoding="async" style="object-position:center 40%"></figure>
+      <figure class="ph has-img w3"><img src="/metalart/img/escada-corrimao.jpg" alt="Escada metálica com corrimão pronta pra instalação" loading="lazy" decoding="async" style="object-position:center 60%"></figure>
+      <figure class="ph has-img w4"><img src="/metalart/img/grade-protecao.jpg" alt="Grade de proteção soldada, antes da pintura" loading="lazy" decoding="async" style="object-position:center 60%"></figure>
+      <figure class="ph has-img w5"><img src="/metalart/img/brise.jpg" alt="Brise metálico em fabricação" loading="lazy" decoding="async" style="object-position:center 55%"></figure>
+      <figure class="ph has-img w6"><img src="/metalart/img/portao-pivotante.jpg" alt="Quadro de portão pivotante sendo soldado" loading="lazy" decoding="async" style="object-position:center 60%"></figure>
     </div>
   </div>
 </section>
